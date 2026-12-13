@@ -13,10 +13,15 @@
       name="description"
       content="I’m Arnab Pandit, an MBA candidate in International Transportation &amp; Logistics at IMU Kolkata, with experience in EXIM documentation, customs compliance, ocean freight and port operations."
     />
+    <meta name="theme-color" content="#0d1c42" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
@@ -27,106 +32,123 @@
   </head>
   <body>
     <nav class="nav" aria-label="Main">
-      <a href="#top" class="brand">Arnab Pandit</a>
-      <div>
-        <a href="#profile">Profile</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#skills">Skills</a>
-        <a href="#testimonials">Testimonials</a>
-        <a href="#contact">Contact</a>
+      <div class="wrap bar">
+        <a href="#top" class="brand">Arnab Pandit</a>
+        <div class="links" id="links">
+          <a href="#about">About</a><a href="#education">Education</a
+          ><a href="#experience">Experience</a
+          ><a href="#certifications">Certifications</a
+          ><a href="#skills">Skills</a><a href="#testimonials">Testimonials</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <div class="acts">
+          <a
+            class="btn solid sm"
+            href="Arnab_Pandit_Resume.pdf"
+            download="Arnab_Pandit_Resume.pdf"
+            >Download CV</a
+          >
+          <button
+            class="menu"
+            type="button"
+            aria-label="Menu"
+            aria-expanded="false"
+            aria-controls="links"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
     </nav>
 
-    <header class="hero" id="top">
-      <img
-        class="hero-bg"
-        src="images/placeholder-hero.svg"
-        alt=""
-        width="1600"
-        height="900"
-      />
-      <svg
-        class="route"
-        viewBox="0 0 600 200"
-        aria-hidden="true"
-        preserveAspectRatio="xMinYMid meet"
-      >
-        <path d="M6 160 C120 40 220 190 330 100 S520 20 594 70" />
-        <circle cx="6" cy="160" r="4" />
-        <circle cx="594" cy="70" r="4" />
-      </svg>
-      <div class="frame">
-        <p class="tag">International transportation &amp; logistics</p>
-        <div>
-          <h1>
-            <span class="bold">Arnab Pandit</span>
-          </h1>
-          <a
-            class="btn"
-            href="Arnab_Pandit_Resume.pdf"
-            download="Arnab_Pandit_Resume.pdf"
-            ><svg
-              viewBox="0 0 20 20"
-              width="16"
-              height="16"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              aria-hidden="true"
+    <div class="first">
+      <header class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="chip a" style="--i: 0"
+              >Maritime &amp; global logistics</span
             >
-              <path d="M10 2v11M5 9l5 5 5-5M3 18h14" /></svg
-            >Download résumé</a
-          >
-        </div>
-        <div class="foot">
-          <span class="label">Portfolio</span>
-          <a href="#about" class="down" aria-label="Scroll down">
-            <svg
-              viewBox="0 0 40 56"
-              width="34"
-              height="48"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path d="M20 2v50M4 36l16 16 16-16" />
-            </svg>
-          </a>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="sec light" id="about">
-        <div class="split">
-          <div data-r>
-            <h2>Keeping global supply chains moving</h2>
-            <p class="lead soft">
-              I’m an MBA candidate in International Transportation &amp;
-              Logistics at IMU Kolkata. My work centres on EXIM documentation,
-              customs compliance, ocean freight, port and terminal operations,
-              and supply chain visibility. Four years of analytical work before
-              the MBA help me read operations through evidence.
+            <h1 class="a" style="--i: 1">
+              Keeping global supply chains moving - backed by operational
+              evidence.
+            </h1>
+            <p class="sub a" style="--i: 2">
+              MBA candidate in International Transportation &amp; Logistics at
+              IMU Kolkata with 4 years of analytics experience across EXIM
+              workflows, ocean freight and port operations.
             </p>
+            <div class="cta a" style="--i: 3">
+              <a
+                class="btn solid"
+                href="Arnab_Pandit_Resume.pdf"
+                download="Arnab_Pandit_Resume.pdf"
+                ><svg
+                  viewBox="0 0 20 20"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M10 2v11M5 9l5 5 5-5M3 18h14" /></svg
+                >Download Resume</a
+              >
+              <a class="btn line" href="#experience"
+                >Explore Experience<svg
+                  viewBox="0 0 20 20"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M3 10h13M11 5l5 5-5 5" /></svg
+              ></a>
+            </div>
+            <div class="stats a" style="--i: 4">
+              <div>
+                <strong>4+ Years</strong
+                ><span>Data &amp; Business Analytics</span>
+              </div>
+              <div>
+                <strong>EXIM &amp; Port</strong><span>Terminal Exposure</span>
+              </div>
+              <div><strong>IMU Kolkata</strong><span>MBA ITLM ’27</span></div>
+            </div>
           </div>
-          <figure class="wide" data-r style="--d: 0.15s">
+          <figure class="shot a" style="--i: 2">
             <img
-              class="ph"
               src="images/hero-banner.png"
-              alt="Placeholder image of a port"
+              alt="Container port at sunset with ships, cranes and global shipping routes"
               width="1600"
-              height="1000"
-              loading="lazy"
+              height="1200"
             />
+            <figcaption>
+              <span>Commercial Maritime</span><span>EXIM</span
+              ><span>Analytics</span>
+            </figcaption>
           </figure>
         </div>
-      </section>
+      </header>
 
-      <section class="sec dark" id="profile">
-        <div class="bio">
-          <figure class="photo" data-wipe>
+      <div class="strip">
+        <ul class="wrap">
+          <li>EXIM Documentation</li>
+          <li>Customs Compliance</li>
+          <li>Ocean Freight</li>
+          <li>Port Operations</li>
+          <li>Terminal Operating Systems</li>
+          <li>Power BI &amp; SQL</li>
+        </ul>
+      </div>
+    </div>
+
+    <main>
+      <section class="sec" id="about">
+        <div class="wrap about">
+          <figure class="portrait" data-r>
             <img
               src="images/arnab.jpg"
               alt="Portrait of Arnab Pandit"
@@ -134,51 +156,52 @@
               height="354"
             />
           </figure>
-          <div class="rows">
-            <div class="row rule" data-r>
-              <h3 class="label">Bio</h3>
+          <div data-r style="--d: 0.12s">
+            <h2>About me</h2>
+            <p class="lead">
+              I am a Kolkata-based MBA candidate in International Transportation
+              &amp; Logistics at Indian Maritime University &amp; DMET,
+              graduating in 2027. Through industry internships and port
+              exposure—covering EXIM documentation, customs compliance, ocean
+              freight under Incoterms, live TOS operations at Century Ports
+              (SMPK), and business analytics at Krutanic—I have built a grounded
+              view of end-to-end global trade. Prior to the MBA, I spent four
+              years in data analytics at Cognizant, giving me an evidence-based
+              lens for solving operational and commercial challenges.
+            </p>
+            <div class="card tint">
+              <h3>My approach</h3>
               <p>
-                I’m based in Kolkata and completing my MBA in International
-                Transportation &amp; Logistics at Indian Maritime University
-                &amp; DMET, graduating in 2027. My internships have covered EXIM
-                documentation and customs compliance, ocean freight tariffs
-                under Incoterms, live port and Terminal Operating System
-                operations at Century Ports (SMPK), and business analytics at
-                Krutanic. Before the MBA, I spent four years as a Data Engineer
-                at Cognizant.
-              </p>
-            </div>
-            <div class="row rule" data-r style="--d: 0.1s">
-              <h3 class="label">My approach</h3>
-              <p>
-                I see logistics as a chain of decisions that has to stay
-                compliant, visible and cost-effective from the factory gate to
-                the destination port. I want to bring clear documentation, sound
-                trade compliance and evidence-based operations to that chain,
-                and my analytical background helps me spot where it slows down.
+                Global logistics is a chain of commercial decisions that must
+                stay compliant, visible, and cost-effective from the factory
+                gate to the destination port. Combining structured EXIM
+                documentation and trade compliance with four years of analytical
+                experience, I bring evidence-based clarity to every
+                stage—spotting operational bottlenecks before they affect cost
+                or transit time.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="sec light" id="education">
-        <div class="split">
+      <section class="sec alt" id="education">
+        <div class="wrap split">
           <div data-r>
             <h2>Education</h2>
-            <p class="lead soft">
+            <p class="sub">
               I started with a technical degree, then moved into a management
               degree built around maritime trade and logistics. I’ve added short
               courses in supply chain analytics, ship operations and safety
               management along the way.
             </p>
           </div>
-          <div class="list" data-stagger>
-            <div class="item rule" data-r>
+          <div class="stack" data-stagger>
+            <div class="card lift row" data-r>
               <img
                 class="logo"
                 src="images/companies/indianmaritimeuniversity_kolkata_logo.jfif"
-                alt="Indian Maritime University &amp; DMET logo placeholder"
+                alt="Indian Maritime University &amp; DMET logo"
                 width="100"
                 height="100"
                 loading="lazy"
@@ -191,11 +214,11 @@
                 </p>
               </div>
             </div>
-            <div class="item rule" data-r>
+            <div class="card lift row" data-r>
               <img
                 class="logo"
                 src="images/companies/dit_university_logo.jfif"
-                alt="DIT University logo placeholder"
+                alt="DIT University logo"
                 width="100"
                 height="100"
                 loading="lazy"
@@ -209,445 +232,546 @@
         </div>
       </section>
 
-      <section class="sec dark" id="experience">
-        <h2 class="right" data-r>Experience</h2>
-        <div class="cols" data-stagger>
-          <article class="rule" data-r>
-            <div class="exp-head">
-              <img
-                class="logo"
-                src="images/companies/century_plyboards_logo.jfif"
-                alt="Century Plyboards (I) Ltd logo placeholder"
-                width="100"
-                height="100"
-                loading="lazy"
-              />
-              <div>
-                <p class="year">2026</p>
-                <h3>Century Plyboards (I) Ltd</h3>
-                <p class="role">International Business Intern, 45 days</p>
+      <section class="sec" id="experience">
+        <div class="wrap">
+          <h2 data-r>Experience</h2>
+          <div class="cols" data-stagger>
+            <article class="card lift" data-r>
+              <div class="row">
+                <img
+                  class="logo"
+                  src="images/companies/century_plyboards_logo.jfif"
+                  alt="Century Plyboards (I) Ltd logo"
+                  width="100"
+                  height="100"
+                  loading="lazy"
+                />
+                <div>
+                  <span class="year">2026</span>
+                  <h3>Century Plyboards (I) Ltd</h3>
+                  <p class="role">International Business Intern, 45 days</p>
+                </div>
               </div>
-            </div>
-            <p class="desc">
-              I managed EXIM documentation and customs compliance, analysed
-              Incoterms-based ocean freight tariffs, and evaluated live port and
-              Terminal Operating System operations at Century Ports (SMPK).
-            </p>
-          </article>
-          <article class="rule" data-r>
-            <div class="exp-head">
-              <img
-                class="logo"
-                src="images/companies/krutanic_logo.jfif"
-                alt="Krutanic logo placeholder"
-                width="100"
-                height="100"
-                loading="lazy"
-              />
-              <div>
-                <p class="year">2026</p>
-                <h3>Krutanic</h3>
-                <p class="role">Business Analytics Intern, 90 days</p>
-              </div>
-            </div>
-            <p class="desc">
-              I turned raw operational data into interactive dashboards for
-              logistics and business decisions, and shared clear insights with
-              stakeholders in collaboration with Adobe.
-            </p>
-          </article>
-          <article class="rule" data-r>
-            <div class="exp-head">
-              <img
-                class="logo"
-                src="images/companies/cognizant_logo.jfif"
-                alt="Cognizant logo placeholder"
-                width="100"
-                height="100"
-                loading="lazy"
-              />
-              <div>
-                <p class="year">2021 to 2025</p>
-                <h3>Cognizant</h3>
-                <p class="role">Data Engineer (Associate), 4 years</p>
-              </div>
-            </div>
-            <p class="desc">
-              Four years of enterprise data work: I led system migrations and
-              built analytical pipelines that cut operational costs by 25%, sped
-              up business analytics by 40% and held 96% production stability. It
-              built the project management and team leadership I now bring to
-              logistics.
-            </p>
-          </article>
-          <article class="rule" data-r>
-            <div class="exp-head">
-              <img
-                class="logo"
-                src="images/companies/ongc_logo.jfif"
-                alt="ONGC logo placeholder"
-                width="100"
-                height="100"
-                loading="lazy"
-              />
-              <div>
-                <p class="year">2020</p>
-                <h3>ONGC</h3>
-                <p class="role">Summer Intern, 30 days</p>
-              </div>
-            </div>
-            <p class="desc">
-              I evaluated gravel pack performance with data analysis to minimise
-              skin factor and maximise cost-effectiveness.
-            </p>
-          </article>
-          <article class="rule" data-r>
-            <div class="exp-head">
-              <img
-                class="logo"
-                src="images/companies/reliance_logo.jfif"
-                alt="Reliance Industries Limited logo placeholder"
-                width="100"
-                height="100"
-                loading="lazy"
-              />
-              <div>
-                <p class="year">2019</p>
-                <h3>Reliance Industries Limited</h3>
-                <p class="role">Field Intern, 30 days</p>
-              </div>
-            </div>
-            <p class="desc">
-              I analysed gas-liquid flow regimes and slug removal systems that
-              keep extraction continuous in deep-water basins.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="sec mid" id="certifications">
-        <h2 data-r>Certifications</h2>
-        <!-- Add your certificates: replace each img src with your file in images/certificates/. For a PDF, keep a preview image and add data-file="images/certificates/name.pdf" to the link. Delete or duplicate a figure to change the count. -->
-        <div class="certs" data-stagger>
-          <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/certificates/nptel.jfif"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: Supply Chain Analytics"
-              ><img
-                src="images/certificates/nptel.jfif"
-                alt="Supply Chain Analytics certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>Supply Chain Analytics</h3>
-              <p>NPTEL</p>
-            </figcaption>
-          </figure>
-          <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/certificates/udemy.jfif"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: Fundamentals of Supply Chain Management"
-              ><img
-                src="images/certificates/udemy.jfif"
-                alt="Fundamentals of Supply Chain Management certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>Fundamentals of Supply Chain Management</h3>
-              <p>Udemy</p>
-            </figcaption>
-          </figure>
-          <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/certificates/imo.jfif"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: An Introduction to Energy Efficient Ship Operation"
-              ><img
-                src="images/certificates/imo.jfif"
-                alt="An Introduction to Energy Efficient Ship Operation certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>An Introduction to Energy Efficient Ship Operation</h3>
-              <p>IMO</p>
-            </figcaption>
-          </figure>
-          <!-- <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/placeholder-certificate.svg"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: ISO 45001:2018 Occupational Health &amp; Safety Management System Awareness"
-              ><img
-                src="images/placeholder-certificate.svg"
-                alt="Placeholder for the ISO 45001:2018 Occupational Health &amp; Safety Management System Awareness certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>
-                ISO 45001:2018 Occupational Health &amp; Safety Management
-                System Awareness
-              </h3>
-              <p>IACS</p>
-            </figcaption>
-          </figure> -->
-          <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/certificates/six-sigma.jfif"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: Six Sigma White Belt"
-              ><img
-                src="images/certificates/six-sigma.jfif"
-                alt="Six Sigma White Belt certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>Six Sigma White Belt</h3>
-              <p>C.S.S.C</p>
-            </figcaption>
-          </figure>
-          <figure class="cert" data-r>
-            <a
-              class="cert-img"
-              href="images/certificates/krutanic.jfif"
-              target="_blank"
-              rel="noopener"
-              aria-label="Open certificate: Business Analytics"
-              ><img
-                src="images/certificates/krutanic.jfif"
-                alt="Business Analytics certificate"
-                width="1600"
-                height="1130"
-                loading="lazy"
-            /></a>
-            <figcaption>
-              <h3>Business Analytics</h3>
-              <p>Krutanic</p>
-            </figcaption>
-          </figure>
-        </div>
-        <p class="more" data-r>
-          <a
-            href="https://www.linkedin.com/in/arnab-pandit0309/details/certifications/"
-            target="_blank"
-            rel="noopener"
-            >See all certifications on LinkedIn</a
-          >
-        </p>
-      </section>
-
-      <section class="sec light" id="skills">
-        <h2 data-r>Skills</h2>
-        <div class="grid" data-stagger>
-          <div class="rule" data-r>
-            <h3>Logistics and trade</h3>
-            <p>
-              EXIM documentation<br />Customs compliance<br />Incoterms<br />Ocean
-              freight tariffs<br />Port operations<br />Terminal Operating
-              Systems<br />Freight forwarder coordination
-            </p>
-          </div>
-          <div class="rule" data-r>
-            <h3>Management</h3>
-            <p>
-              Team management<br />Project management<br />Financial analysis<br />Documentation
-            </p>
-          </div>
-          <div class="rule" data-r>
-            <h3>Analytics tools</h3>
-            <p>Power BI<br />MS Excel<br />JIRA</p>
-          </div>
-          <div class="rule" data-r>
-            <h3>Data and code</h3>
-            <p>SQL<br />Python<br />PostgreSQL<br />Spark<br />AWS<br />IICS</p>
-          </div>
-          <div class="rule" data-r>
-            <h3>Languages</h3>
-            <p>English<br />Hindi<br />Bengali</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec mid" id="testimonials">
-        <h2 data-r>Testimonials</h2>
-        <div class="quotes" data-stagger>
-          <figure class="q" data-r>
-            <div class="who-row">
-              <img
-                class="avatar"
-                src="images/firdaus.jfif"
-                alt="Portrait of Firdaus Ansari"
-                width="400"
-                height="500"
-                loading="lazy"
-              />
-              <div>
-                <h3>Firdaus Ansari</h3>
-                <p class="who">Project Assistant at IIT ISM Dhanbad</p>
-              </div>
-            </div>
-            <blockquote>
-              <p class="clamp">
-                “Arnab's analytical prowess and strong problem-solving skills
-                were instrumental in overcoming complex challenges. His ability
-                to deliver high-quality code within tight deadlines showcases
-                his commitment to excellence. A true team player, Arnab's
-                positive attitude and effective communication made our
-                collaboration seamless. I have no doubt that his skills and work
-                ethic will continue to bring success to any endeavor he
-                undertakes.”
+              <p class="desc">
+                I managed EXIM documentation and customs compliance, analysed
+                Incoterms-based ocean freight tariffs, and evaluated live port
+                and Terminal Operating System operations at Century Ports
+                (SMPK).
               </p>
+            </article>
+            <article class="card lift" data-r>
+              <div class="row">
+                <img
+                  class="logo"
+                  src="images/companies/krutanic_logo.jfif"
+                  alt="Krutanic logo"
+                  width="100"
+                  height="100"
+                  loading="lazy"
+                />
+                <div>
+                  <span class="year">2026</span>
+                  <h3>Krutanic</h3>
+                  <p class="role">Business Analytics Intern, 90 days</p>
+                </div>
+              </div>
+              <p class="desc">
+                I turned raw operational data into interactive dashboards for
+                logistics and business decisions, and shared clear insights with
+                stakeholders in collaboration with Adobe.
+              </p>
+            </article>
+            <article class="card lift" data-r>
+              <div class="row">
+                <img
+                  class="logo"
+                  src="images/companies/cognizant_logo.jfif"
+                  alt="Cognizant logo"
+                  width="100"
+                  height="100"
+                  loading="lazy"
+                />
+                <div>
+                  <span class="year">2021 to 2025</span>
+                  <h3>Cognizant</h3>
+                  <p class="role">Data Engineer (Associate), 4 years</p>
+                </div>
+              </div>
+              <p class="desc">
+                Four years of enterprise data work: I led system migrations and
+                built analytical pipelines that cut operational costs by 25%,
+                sped up business analytics by 40% and held 96% production
+                stability. It built the project management and team leadership I
+                now bring to logistics.
+              </p>
+            </article>
+            <article class="card lift" data-r>
+              <div class="row">
+                <img
+                  class="logo"
+                  src="images/companies/ongc_logo.jfif"
+                  alt="ONGC logo"
+                  width="100"
+                  height="100"
+                  loading="lazy"
+                />
+                <div>
+                  <span class="year">2020</span>
+                  <h3>ONGC</h3>
+                  <p class="role">Summer Intern, 30 days</p>
+                </div>
+              </div>
+              <p class="desc">
+                I evaluated gravel pack performance with data analysis to
+                minimise skin factor and maximise cost-effectiveness.
+              </p>
+            </article>
+            <article class="card lift" data-r>
+              <div class="row">
+                <img
+                  class="logo"
+                  src="images/companies/reliance_logo.jfif"
+                  alt="Reliance Industries Limited logo"
+                  width="100"
+                  height="100"
+                  loading="lazy"
+                />
+                <div>
+                  <span class="year">2019</span>
+                  <h3>Reliance Industries Limited</h3>
+                  <p class="role">Field Intern, 30 days</p>
+                </div>
+              </div>
+              <p class="desc">
+                I analysed gas-liquid flow regimes and slug removal systems that
+                keep extraction continuous in deep-water basins.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec alt" id="certifications">
+        <div class="wrap">
+          <h2 data-r>Certifications</h2>
+          <div class="certs" data-stagger>
+            <figure class="cert card lift" data-r>
               <a
-                class="read"
-                href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
+                class="cert-img"
+                href="images/certificates/nptel.jfif"
                 target="_blank"
                 rel="noopener"
-                >Read more</a
-              >
-            </blockquote>
-          </figure>
-          <figure class="q" data-r>
-            <div class="who-row">
-              <img
-                class="avatar"
-                src="images/rakesh.jfif"
-                alt="Portrait of Rakesh K. Pandey"
-                width="400"
-                height="500"
-                loading="lazy"
-              />
+                aria-label="Open certificate: Supply Chain Analytics"
+                ><img
+                  src="images/certificates/nptel.jfif"
+                  alt="Supply Chain Analytics certificate"
+                  width="1600"
+                  height="1130"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                <h3>Supply Chain Analytics</h3>
+                <p>NPTEL</p>
+              </figcaption>
+            </figure>
+            <figure class="cert card lift" data-r>
+              <a
+                class="cert-img"
+                href="images/certificates/udemy.jfif"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open certificate: Fundamentals of Supply Chain Management"
+                ><img
+                  src="images/certificates/udemy.jfif"
+                  alt="Fundamentals of Supply Chain Management certificate"
+                  width="1600"
+                  height="1130"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                <h3>Fundamentals of Supply Chain Management</h3>
+                <p>Udemy</p>
+              </figcaption>
+            </figure>
+            <figure class="cert card lift" data-r>
+              <a
+                class="cert-img"
+                href="images/certificates/imo.jfif"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open certificate: An Introduction to Energy Efficient Ship Operation"
+                ><img
+                  src="images/certificates/imo.jfif"
+                  alt="An Introduction to Energy Efficient Ship Operation certificate"
+                  width="1600"
+                  height="1130"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                <h3>An Introduction to Energy Efficient Ship Operation</h3>
+                <p>IMO</p>
+              </figcaption>
+            </figure>
+            <figure class="cert card lift" data-r>
+              <a
+                class="cert-img"
+                href="images/certificates/six-sigma.jfif"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open certificate: Six Sigma White Belt"
+                ><img
+                  src="images/certificates/six-sigma.jfif"
+                  alt="Six Sigma White Belt certificate"
+                  width="1600"
+                  height="1130"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                <h3>Six Sigma White Belt</h3>
+                <p>C.S.S.C</p>
+              </figcaption>
+            </figure>
+            <figure class="cert card lift" data-r>
+              <a
+                class="cert-img"
+                href="images/certificates/krutanic.jfif"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open certificate: Business Analytics"
+                ><img
+                  src="images/certificates/krutanic.jfif"
+                  alt="Business Analytics certificate"
+                  width="1600"
+                  height="1130"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                <h3>Business Analytics</h3>
+                <p>Krutanic</p>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="more" data-r>
+            <a
+              href="https://www.linkedin.com/in/arnab-pandit0309/details/certifications/"
+              target="_blank"
+              rel="noopener"
+              >See all certifications on LinkedIn</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="sec" id="skills">
+        <div class="wrap">
+          <h2 data-r>Skills</h2>
+          <div class="grid" data-stagger>
+            <div class="card lift" data-r>
+              <h3>Logistics and trade</h3>
+              <ul class="chips">
+                <li>EXIM documentation</li>
+                <li>Customs compliance</li>
+                <li>Incoterms</li>
+                <li>Ocean freight tariffs</li>
+                <li>Port operations</li>
+                <li>Terminal Operating Systems</li>
+                <li>Freight forwarder coordination</li>
+              </ul>
+            </div>
+            <div class="card lift" data-r>
+              <h3>Management</h3>
+              <ul class="chips">
+                <li>Team management</li>
+                <li>Project management</li>
+                <li>Financial analysis</li>
+                <li>Documentation</li>
+              </ul>
+            </div>
+            <div class="card lift" data-r>
+              <h3>Analytics tools</h3>
+              <ul class="chips">
+                <li>Power BI</li>
+                <li>MS Excel</li>
+                <li>JIRA</li>
+              </ul>
+            </div>
+            <div class="card lift" data-r>
+              <h3>Data and code</h3>
+              <ul class="chips">
+                <li>SQL</li>
+                <li>Python</li>
+                <li>PostgreSQL</li>
+                <li>Spark</li>
+                <li>AWS</li>
+                <li>IICS</li>
+              </ul>
+            </div>
+            <div class="card lift" data-r>
+              <h3>Languages</h3>
+              <ul class="chips">
+                <li>English</li>
+                <li>Hindi</li>
+                <li>Bengali</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec alt" id="testimonials">
+        <div class="wrap">
+          <h2 data-r>Testimonials</h2>
+          <div class="quotes" data-stagger>
+            <figure class="q card lift" data-r>
+              <div class="row">
+                <img
+                  class="avatar"
+                  src="images/firdaus.jfif"
+                  alt="Portrait of Firdaus Ansari"
+                  width="400"
+                  height="500"
+                  loading="lazy"
+                />
+                <div>
+                  <h3>Firdaus Ansari</h3>
+                  <p class="who">Project Assistant at IIT ISM Dhanbad</p>
+                </div>
+              </div>
+              <blockquote>
+                <p class="clamp">
+                  “Arnab's analytical prowess and strong problem-solving skills
+                  were instrumental in overcoming complex challenges. His
+                  ability to deliver high-quality code within tight deadlines
+                  showcases his commitment to excellence. A true team player,
+                  Arnab's positive attitude and effective communication made our
+                  collaboration seamless. I have no doubt that his skills and
+                  work ethic will continue to bring success to any endeavor he
+                  undertakes.”
+                </p>
+                <a
+                  class="read"
+                  href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
+                  target="_blank"
+                  rel="noopener"
+                  >Read more</a
+                >
+              </blockquote>
+            </figure>
+            <figure class="q card lift" data-r>
+              <div class="row">
+                <img
+                  class="avatar"
+                  src="images/rakesh.jfif"
+                  alt="Portrait of Rakesh K. Pandey"
+                  width="400"
+                  height="500"
+                  loading="lazy"
+                />
+                <div>
+                  <h3>Rakesh K. Pandey</h3>
+                  <p class="who">
+                    Head, Department of Petroleum and Energy Studies, DIT
+                    University
+                  </p>
+                </div>
+              </div>
+              <blockquote>
+                <p class="clamp">
+                  “I have known Arnab since his undergraduate academic journey,
+                  during which he consistently demonstrated strong technical
+                  expertise, analytical thinking, and exceptional
+                  problem-solving skills. He has always been eager to
+                  participate and contribute toward solving practical challenges
+                  through his transdisciplinary approach and ability to
+                  integrate technology strategically. With his pursuit of an MBA
+                  in Logistics Management (ITLM), I am confident that Arnab will
+                  excel in leveraging technological insights for business
+                  decision-making, process optimization, and driving innovative
+                  solutions within dynamic organizational environments. I wish
+                  him best of luck in all his future endeavors.”
+                </p>
+                <a
+                  class="read"
+                  href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
+                  target="_blank"
+                  rel="noopener"
+                  >Read more</a
+                >
+              </blockquote>
+            </figure>
+            <figure class="q card lift" data-r>
+              <div class="row">
+                <img
+                  class="avatar"
+                  src="images/vivek.jfif"
+                  alt="Portrait of Vivek Pandey"
+                  width="400"
+                  height="500"
+                  loading="lazy"
+                />
+                <div>
+                  <h3>Vivek Pandey</h3>
+                  <p class="who">
+                    Business Analyst at Cognizant Technology Solutions
+                  </p>
+                </div>
+              </div>
+              <blockquote>
+                <p class="clamp">
+                  “I had the pleasure of working with Arnab, and I can
+                  confidently say he is a dedicated and proactive professional.
+                  His attention to detail, problem-solving mindset, and positive
+                  attitude made a great impact on our team. Arnab consistently
+                  delivers high-quality work and is always willing to go the
+                  extra mile. He is a valuable asset to any team!”
+                </p>
+                <a
+                  class="read"
+                  href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
+                  target="_blank"
+                  rel="noopener"
+                  >Read more</a
+                >
+              </blockquote>
+            </figure>
+          </div>
+          <p class="more" data-r>
+            <a
+              href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
+              target="_blank"
+              rel="noopener"
+              >Read all recommendations on LinkedIn</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="sec" id="contact">
+        <div class="wrap">
+          <div class="contact" data-r>
+            <h2>Get in touch</h2>
+            <p class="sub">
+              I’m looking for a strategic role in EXIM, maritime trade and
+              logistics management. Write to me, or download my résumé.
+            </p>
+            <div class="cgrid">
               <div>
-                <h3>Rakesh K. Pandey</h3>
-                <p class="who">
-                  Head, Department of Petroleum and Energy Studies, DIT
-                  University
+                <i class="ic"
+                  ><svg
+                    viewBox="0 0 20 20"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2.5" y="4.5" width="15" height="11" rx="2.2" />
+                    <path d="m3.2 6.2 6.8 5 6.8-5" /></svg
+                ></i>
+                <p>
+                  <span>Email</span
+                  ><a href="mailto:arnabpe@gmail.com">arnabpe@gmail.com</a>
                 </p>
               </div>
-            </div>
-            <blockquote>
-              <p class="clamp">
-                “I have known Arnab since his undergraduate academic journey,
-                during which he consistently demonstrated strong technical
-                expertise, analytical thinking, and exceptional problem-solving
-                skills. He has always been eager to participate and contribute
-                toward solving practical challenges through his
-                transdisciplinary approach and ability to integrate technology
-                strategically. With his pursuit of an MBA in Logistics
-                Management (ITLM), I am confident that Arnab will excel in
-                leveraging technological insights for business decision-making,
-                process optimization, and driving innovative solutions within
-                dynamic organizational environments. I wish him best of luck in
-                all his future endeavors.”
-              </p>
-              <a
-                class="read"
-                href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
-                target="_blank"
-                rel="noopener"
-                >Read more</a
-              >
-            </blockquote>
-          </figure>
-          <figure class="q" data-r>
-            <div class="who-row">
-              <img
-                class="avatar"
-                src="images/vivek.jfif"
-                alt="Portrait of Vivek Pandey"
-                width="400"
-                height="500"
-                loading="lazy"
-              />
               <div>
-                <h3>Vivek Pandey</h3>
-                <p class="who">
-                  Business Analyst at Cognizant Technology Solutions
+                <i class="ic"
+                  ><svg
+                    viewBox="0 0 20 20"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5.6 3h2.3l1.2 3.2-1.6 1.2a8.4 8.4 0 0 0 4.9 4.9l1.2-1.6 3.2 1.2v2.3A1.6 1.6 0 0 1 15.2 15.8 12.2 12.2 0 0 1 4.2 4.8 1.6 1.6 0 0 1 5.6 3z"
+                    /></svg
+                ></i>
+                <p>
+                  <span>Phone</span
+                  ><a href="tel:+917407270601">+91 7407270601</a>
                 </p>
               </div>
+              <div>
+                <i class="ic"
+                  ><svg
+                    viewBox="0 0 20 20"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2.5" y="2.5" width="15" height="15" rx="2.8" />
+                    <path
+                      d="M6.8 9v5M6.8 6.4v.01M10 14V9m0 2.2c0-1.3.9-2.2 2.1-2.2s2.1.9 2.1 2.2V14"
+                    /></svg
+                ></i>
+                <p>
+                  <span>LinkedIn</span
+                  ><a
+                    href="https://www.linkedin.com/in/arnab-pandit0309"
+                    target="_blank"
+                    rel="noopener"
+                    >linkedin.com/in/arnab-pandit0309</a
+                  >
+                </p>
+              </div>
+              <div>
+                <i class="ic"
+                  ><svg
+                    viewBox="0 0 20 20"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M10 17.6s5.6-4.8 5.6-9.2a5.6 5.6 0 0 0-11.2 0c0 4.4 5.6 9.2 5.6 9.2z"
+                    />
+                    <circle cx="10" cy="8.4" r="2.1" /></svg
+                ></i>
+                <p><span>Location</span><b>Kolkata, West Bengal, India</b></p>
+              </div>
             </div>
-            <blockquote>
-              <p class="clamp">
-                “I had the pleasure of working with Arnab, and I can confidently
-                say he is a dedicated and proactive professional. His attention
-                to detail, problem-solving mindset, and positive attitude made a
-                great impact on our team. Arnab consistently delivers
-                high-quality work and is always willing to go the extra mile. He
-                is a valuable asset to any team!”
-              </p>
-              <a
-                class="read"
-                href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
-                target="_blank"
-                rel="noopener"
-                >Read more</a
+            <a
+              class="btn white"
+              href="Arnab_Pandit_Resume.pdf"
+              download="Arnab_Pandit_Resume.pdf"
+              ><svg
+                viewBox="0 0 20 20"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
               >
-            </blockquote>
-          </figure>
-        </div>
-        <p class="more" data-r>
-          <a
-            href="https://www.linkedin.com/in/arnab-pandit0309/details/recommendations/?detailScreenTabIndex=0"
-            target="_blank"
-            rel="noopener"
-            >Read all recommendations on LinkedIn</a
-          >
-        </p>
-      </section>
-
-      <section class="sec dark" id="contact">
-        <h2 data-r>Get in touch</h2>
-        <div class="people" data-stagger>
-          <div data-r>
-            <h3>Email</h3>
-            <p><a href="mailto:arnabpe@gmail.com">arnabpe@gmail.com</a></p>
-          </div>
-          <div data-r>
-            <h3>Phone</h3>
-            <p><a href="tel:+917407270601">+91 7407270601</a></p>
-          </div>
-          <div data-r>
-            <h3>LinkedIn</h3>
-            <p>
-              <a
-                href="https://www.linkedin.com/in/arnab-pandit0309"
-                target="_blank"
-                rel="noopener"
-                >linkedin.com/in/arnab-pandit0309</a
-              >
-            </p>
-          </div>
-          <div data-r>
-            <h3>Location</h3>
-            <p>Kolkata, West Bengal, India</p>
+                <path d="M10 2v11M5 9l5 5 5-5M3 18h14" /></svg
+              >Download Resume</a
+            >
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <span>Arnab Pandit</span>
-      <a href="#top">Back to top</a>
+      <div class="wrap">
+        <span>Arnab Pandit</span><a href="#top">Back to top</a>
+      </div>
     </footer>
   </body>
 </html>

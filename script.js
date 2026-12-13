@@ -1,14 +1,14 @@
 (() => {
   const all = (s) => [...document.querySelectorAll(s)];
-  const items = all('[data-r],[data-wipe]');
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Stagger children of any group marked data-stagger
-  all('[data-stagger]').forEach((group) =>
-    [...group.children].forEach((child, i) => child.style.setProperty('--d', `${i * 0.09}s`))
+  all('[data-stagger]').forEach((g) =>
+    [...g.children].forEach((c, i) => c.style.setProperty('--d', `${i * 0.08}s`))
   );
 
   // Reveal on scroll, once per element
+  const items = all('[data-r]');
   if (calm || !('IntersectionObserver' in window)) {
     items.forEach((el) => el.classList.add('in'));
   } else {
@@ -19,22 +19,25 @@
           e.target.classList.add('in');
           io.unobserve(e.target);
         }),
-      { threshold: 0.15, rootMargin: '0px 0px -6% 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -6% 0px' }
     );
     items.forEach((el) => io.observe(el));
   }
 
-  // Nav is transparent over the hero, then stays put with a glass background once the hero is behind it
+  // Nav: transparent at the top, frosted glass once you scroll
   const nav = document.querySelector('.nav');
-  const hero = document.querySelector('.hero');
-  const setGlass = (on) => nav.classList.toggle('glass', on);
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => setGlass(!e.isIntersecting), {
-      rootMargin: `-${nav.offsetHeight}px 0px 0px 0px`,
-    }).observe(hero);
-  } else {
-    addEventListener('scroll', () => setGlass(scrollY > hero.offsetHeight - nav.offsetHeight), { passive: true });
-  }
+  const onScroll = () => nav.classList.toggle('glass', scrollY > 12);
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  // Mobile menu
+  const menu = document.querySelector('.menu');
+  const setOpen = (open) => {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+  };
+  menu.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+  all('.links a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
 
   // Show "Read more" only on testimonials that are actually cut off
   const checkClamp = () =>
@@ -45,7 +48,7 @@
   addEventListener('load', checkClamp);
   addEventListener('resize', checkClamp);
 
-  // Each certificate opens its own file: the data-file path if set, otherwise the image itself
+  // Each certificate opens its own file: data-file if set, otherwise the image itself
   all('.cert-img').forEach((a) => {
     a.href = a.dataset.file || a.querySelector('img').src;
   });
